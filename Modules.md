@@ -4,16 +4,16 @@
 ---
 module: text
 background:
-  - color: #fff
-  - object:
-    - id: 234
-    - type: image
-    - opacity: 0.5
-    - bbox: [x1,y1,x2,y2]
+  color: #fff
+  object:
+    id: 234
+    type: image
+    opacity: 0.5
+    bbox: [x1,y1,x2,y2]
 text:
-  - position: left | center | right
-  - color: #000
-  - content: > ## Oris ipse Cretenque
+  position: left | center | right
+  color: #000
+  content: > ## Oris ipse Cretenque
 
             Lorem markdownum delubraque lacrimae, fama **est nomine** omnia natumque,
             Penthea. [Ad vim](http://www.potitur.com/est) sanguineae fecerat armet; cum
@@ -34,12 +34,12 @@ text:
 ---
 module: object
 background:
-  - color: #fff
-  - object:
-    - id: 234
-    - type: image
-    - opacity: 0.5
-    - bbox: [x1,y1,x2,y2]
+  color: #fff
+  object:
+    id: 234
+    type: image
+    opacity: 0.5
+    bbox: [x1,y1,x2,y2]
 type: image | video | place | etc
 id: 234
 size: small | medium | big
@@ -47,5 +47,33 @@ position: left | center | right
 caption: this is a caption
 mobile: true
 bbox: [x1,y1,x2,y2]
+---
+```
+## gallery
+
+```YAML
+---
+module: gallery
+background:
+  color: #fff
+  object:
+    id: 234
+    type: image
+    opacity: 0.5
+    bbox: [x1,y1,x2,y2]
+objects:
+  - id: 234
+    type: image | video | place | etc
+    bbox: [x1,y1,x2,y2]
+    caption: this is a caption
+    order: 0
+  - id: 584
+    type: image | video | place | etc
+    bbox: [x1,y1,x2,y2]
+    caption: this is another caption
+    order: 1
+layout: grid | slideshow | masonry
+caption: this is a caption
+mobile: true
 ---
 ```
