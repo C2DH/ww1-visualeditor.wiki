@@ -1,1 +1,29 @@
 ## text
+
+```YAML
+---
+type: text
+background:
+  - color: #fff
+  - object:
+    - id: 234
+    - opacity: 0.5
+    - bbox: [x1,y1,x2,y2]
+text:
+  - position: left | center | right
+  - color: #000
+  - content: > ## Oris ipse Cretenque
+
+            Lorem markdownum delubraque lacrimae, fama **est nomine** omnia natumque,
+            Penthea. [Ad vim](http://www.potitur.com/est) sanguineae fecerat armet; cum
+            iacit inquit letale, init ipsa.
+
+            1. Aequora nostroque est erat
+            2. Pelle fugisse tenebris prohibes coniunx ingenti lanient
+            3. Damnarat gradere
+
+            Me cladi in *lucoque*, cortex mea creditur memoro adpositis adeo. Tibi hoc pia,
+            et cum non **ensis fuit est** Ampycides ulla? Mox adit. Ubi poenas atque gaudet
+            crepuscula quarum gravidamque ponto amnis induere.
+---
+```
