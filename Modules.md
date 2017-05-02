@@ -2,11 +2,12 @@
 
 ```YAML
 ---
-type: text
+module: text
 background:
   - color: #fff
   - object:
     - id: 234
+    - type: image
     - opacity: 0.5
     - bbox: [x1,y1,x2,y2]
 text:
@@ -25,5 +26,26 @@ text:
             Me cladi in *lucoque*, cortex mea creditur memoro adpositis adeo. Tibi hoc pia,
             et cum non **ensis fuit est** Ampycides ulla? Mox adit. Ubi poenas atque gaudet
             crepuscula quarum gravidamque ponto amnis induere.
+---
+```
+## object
+
+```YAML
+---
+module: object
+background:
+  - color: #fff
+  - object:
+    - id: 234
+    - type: image
+    - opacity: 0.5
+    - bbox: [x1,y1,x2,y2]
+type: image | video | place | etc
+id: 234
+size: small | medium | big
+position: left | center | right
+caption: this is a caption
+mobile: true
+bbox: [x1,y1,x2,y2]
 ---
 ```
