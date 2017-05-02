@@ -26,6 +26,7 @@ text:
             Me cladi in *lucoque*, cortex mea creditur memoro adpositis adeo. Tibi hoc pia,
             et cum non **ensis fuit est** Ampycides ulla? Mox adit. Ubi poenas atque gaudet
             crepuscula quarum gravidamque ponto amnis induere.
+mobile: true
 ---
 ```
 ## object
@@ -45,8 +46,8 @@ id: 234
 size: small | medium | big
 position: left | center | right
 caption: this is a caption
-mobile: true
 bbox: [x1,y1,x2,y2]
+mobile: true
 ---
 ```
 ## gallery
@@ -73,6 +74,29 @@ objects:
     caption: this is another caption
     order: 1
 layout: grid | slideshow | masonry
+caption: this is a caption
+mobile: true
+---
+```
+## gallery
+
+```YAML
+---
+module: map
+background:
+  color: #fff
+  object:
+    id: 234
+    type: image
+    opacity: 0.5
+    bbox: [x1,y1,x2,y2]
+objects:
+  - id: 234
+    type: place
+    coordinates: [lng,lat]
+  - id: 439
+    type: place
+    coordinates: [lng,lat]
 caption: this is a caption
 mobile: true
 ---
