@@ -41,7 +41,7 @@ background:
     type: image
     opacity: 0.5
     bbox: [x1,y1,x2,y2]
-type: image | video | place | etc
+type: image | video | etc
 id: 234
 size: small | medium | big
 position: left | center | right
@@ -64,7 +64,7 @@ background:
     bbox: [x1,y1,x2,y2]
 objects:
   - id: 234
-    type: image | video | place | etc
+    type: image | video | etc
     bbox: [x1,y1,x2,y2]
     caption: this is a caption
     order: 0
@@ -94,9 +94,12 @@ objects:
   - id: 234
     type: place
     coordinates: [lng,lat]
+    date: 01/01/1914
   - id: 439
     type: place
     coordinates: [lng,lat]
+    date: 27/01/1914
+animated: true
 caption: this is a caption
 mobile: true
 ---
@@ -215,9 +218,12 @@ map:
     - id: 234
       type: place
       coordinates: [lng,lat]
+      date: 01/01/1913
     - id: 439
       type: place
       coordinates: [lng,lat]
+      date: 27/01/1914
+  animated: true
 layout: text-map | map-text
 mobile: true
 ---
