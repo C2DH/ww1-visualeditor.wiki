@@ -8,7 +8,7 @@ in this page you can find the _data scheme_ proposal related to the single _docu
 |---|---|
 Person|a relevant person|
 Place|a relevant place|
-Event|an event with an exact date|
+Event(?)|an event with an exact date|
 Letter|an image containing text as a letter|
 Telegram/Official document|an image containing text of an official document|
 Picture|an image|
@@ -49,6 +49,6 @@ Doc (pdf,txt)|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_mi
 
 # documents relation
 
-document > document
-
-document > theme (tag) (?)
+|source|target|
+|document|document|
+|document|theme|
