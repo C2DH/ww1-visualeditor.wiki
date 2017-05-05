@@ -56,7 +56,7 @@ Doc (pdf,txt)|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_mi
 |source|target|
 |---|---|
 |document|document|
-|document|theme|
+|document|tag|
 
 # story
 
@@ -81,3 +81,9 @@ Death|type of theme|
 |cover|`number` 234|a document ID|
 |content|`string` this is content |free text but we will use YAML format|
 
+### relation
+
+|source|target|
+|---|---|
+|story|story|
+|story|tag|
