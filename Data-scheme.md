@@ -20,18 +20,18 @@ Doc (pdf,txt)|a generic document|
 # documents properties
 |property|example|description|
 |---|---|---|
-|type|person|which type of document|
-|id|26|an unique id|
-|attachment|/img.jpg|url of the resource|
-|date|27/24/1918|the date which the document refers to|
-|coordinates|[lng,lat]|latitude and longitude|
-|title [en,fr,de]|this is a title |the title of the document|
-|description [en,fr,de]|this is a description |the description of the document|
-|rights|creative commons|the license type|
-|downloadable|true|if a document is downloadable|
-|publisher|national military museum|the owner of the document|
-|transcription|this is a transcription|if the document contains text|
-|place_type|bombing| the kind of place (bombing, cemetery, etc)|
+|type|`string` person|which type of document|
+|id|`number` 26|an unique id|
+|attachment|`string` /img.jpg|url of the resource|
+|date|`date` 27/24/1918|the date which the document refers to|
+|coordinates|`array` [lng,lat]|latitude and longitude|
+|title [en,fr,de]|`object` this is a title |the title of the document|
+|description [en,fr,de]|`object` this is a description |the description of the document|
+|rights|`string` creative commons|the license type|
+|downloadable|`boolean` true|if a document is downloadable|
+|publisher|`string` national military museum|the owner of the document|
+|transcription|`string` this is a transcription|if the document contains text|
+|place_type|`string` bombing| the kind of place (bombing, cemetery, etc)|
 
 # documents types vs documents properties
 |type|id|attachment|date|coordinates|title [en,fr,de]|description [en,fr,de] |rights|downloadable|publisher|transcription|place_type|
