@@ -50,5 +50,6 @@ Doc (pdf,txt)|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_mi
 # documents relation
 
 |source|target|
+|---|---|
 |document|document|
 |document|theme|
