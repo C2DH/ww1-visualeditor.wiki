@@ -57,3 +57,27 @@ Doc (pdf,txt)|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_mi
 |---|---|
 |document|document|
 |document|theme|
+
+# story
+
+### tags (three languages?)
+
+|tag|description|
+|---|---|
+Static|a generic static page (about, terms, etc)|
+Theme|the theme main page|
+Chapter|a single chapter of a theme|
+Educational|an education page|
+Death|type of theme|
+...|type of theme|
+
+### properties
+
+|property|example|description|
+|---|---|---|
+|id|`number` 26|an unique id|
+|title [en,fr,de]|`object` this is a title |the title of the document|
+|description [en,fr,de]|`object` this is a description |the description of the document|
+|cover|`number` 234|a document ID|
+|content|`string` this is content |free text but we will use YAML format|
+
