@@ -136,11 +136,22 @@ background:
     bbox: [x1,y1,x2,y2]
 text:
   color: #000
-  content: > ## Oris ipse Cretenque
+  content:
+    en: > ## Oris ipse Cretenque
 
-            Lorem markdownum delubraque lacrimae, fama **est nomine** omnia natumque,
-            Penthea. [Ad vim](http://www.potitur.com/est) sanguineae fecerat armet; cum
-            iacit inquit letale, init ipsa.
+        Lorem markdownum delubraque lacrimae, fama **est nomine** omnia natumque,
+        Penthea. [Ad vim](http://www.potitur.com/est) sanguineae fecerat armet; cum
+        iacit inquit letale, init ipsa.
+    fr: > ## Oris ipse Cretenque
+
+        Lorem markdownum delubraque lacrimae, fama **est nomine** omnia natumque,
+        Penthea. [Ad vim](http://www.potitur.com/est) sanguineae fecerat armet; cum
+        iacit inquit letale, init ipsa.
+    de: > ## Oris ipse Cretenque
+
+        Lorem markdownum delubraque lacrimae, fama **est nomine** omnia natumque,
+        Penthea. [Ad vim](http://www.potitur.com/est) sanguineae fecerat armet; cum
+        iacit inquit letale, init ipsa.
 object:
   type: image | video | etc
   id: 234
@@ -168,11 +179,22 @@ background:
     bbox: [x1,y1,x2,y2]
 text:
   color: #000
-  content: > ## Oris ipse Cretenque
+  content:
+    en: > ## Oris ipse Cretenque
 
-            Lorem markdownum delubraque lacrimae, fama **est nomine** omnia natumque,
-            Penthea. [Ad vim](http://www.potitur.com/est) sanguineae fecerat armet; cum
-            iacit inquit letale, init ipsa.
+        Lorem markdownum delubraque lacrimae, fama **est nomine** omnia natumque,
+        Penthea. [Ad vim](http://www.potitur.com/est) sanguineae fecerat armet; cum
+        iacit inquit letale, init ipsa.
+    fr: > ## Oris ipse Cretenque
+
+        Lorem markdownum delubraque lacrimae, fama **est nomine** omnia natumque,
+        Penthea. [Ad vim](http://www.potitur.com/est) sanguineae fecerat armet; cum
+        iacit inquit letale, init ipsa.
+    de: > ## Oris ipse Cretenque
+
+        Lorem markdownum delubraque lacrimae, fama **est nomine** omnia natumque,
+        Penthea. [Ad vim](http://www.potitur.com/est) sanguineae fecerat armet; cum
+        iacit inquit letale, init ipsa.
 gallery:
   objects:
     - id: 234
@@ -214,11 +236,22 @@ background:
     bbox: [x1,y1,x2,y2]
 text:
   color: #000
-  content: > ## Oris ipse Cretenque
+  content:
+    en: > ## Oris ipse Cretenque
 
-            Lorem markdownum delubraque lacrimae, fama **est nomine** omnia natumque,
-            Penthea. [Ad vim](http://www.potitur.com/est) sanguineae fecerat armet; cum
-            iacit inquit letale, init ipsa.
+        Lorem markdownum delubraque lacrimae, fama **est nomine** omnia natumque,
+        Penthea. [Ad vim](http://www.potitur.com/est) sanguineae fecerat armet; cum
+        iacit inquit letale, init ipsa.
+    fr: > ## Oris ipse Cretenque
+
+        Lorem markdownum delubraque lacrimae, fama **est nomine** omnia natumque,
+        Penthea. [Ad vim](http://www.potitur.com/est) sanguineae fecerat armet; cum
+        iacit inquit letale, init ipsa.
+    de: > ## Oris ipse Cretenque
+
+        Lorem markdownum delubraque lacrimae, fama **est nomine** omnia natumque,
+        Penthea. [Ad vim](http://www.potitur.com/est) sanguineae fecerat armet; cum
+        iacit inquit letale, init ipsa.
 map:
   objects:
     - id: 234
