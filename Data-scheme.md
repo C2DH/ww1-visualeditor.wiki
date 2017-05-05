@@ -4,6 +4,36 @@ in this page you can find the _data scheme_ proposal related to the single _docu
 
 # documents types
 
+|type|description|
+|---|---|
+Person|a relevant person|
+Place|a relevant place|
+Event|an event with an exact date|
+Letter|an image containing text as a letter|
+Telegram/Official document|an image containing text of an official document|
+Picture|an image|
+Physical objects|an image representing a physical objects|
+Video|a video|
+Audio|an audio|
+Doc (pdf,txt)|a generic document|
+
+# documents properties
+|property|example|description|
+|---|---|---|
+|type|person|which type of document|
+|id|26|an unique id|
+|attachment|/img.jpg|url of the resource|
+|date|27/24/1918|the date which the document refers to|
+|coordinates|[lng,lat]|latitude and longitude|
+|title [en,fr,de]|this is a title |the title of the document|
+|description [en,fr,de]|this is a description |the description of the document|
+|rights|creative commons|the license type|
+|downloadable|true|if a document is downloadable|
+|publisher|national military museum|the owner of the document|
+|transcription|this is a transcription|if the document contains text|
+|place_type|bombing| the kind of place (bombing, cemetery, etc)|
+
+# documents types vs documents properties
 |type|id|attachment|date|coordinates|title [en,fr,de]|description [en,fr,de] |rights|downloadable|publisher|transcription|place_type|
 |---|---|---|---|---|---|---|---|---|---|---|---|
 Person|:heavy_check_mark:|:heavy_multiplication_x:|:heavy_minus_sign:|:heavy_minus_sign:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_multiplication_x:|:heavy_multiplication_x:|
@@ -20,4 +50,5 @@ Doc (pdf,txt)|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_mi
 # documents relation
 
 document > document
+
 document > theme (tag) (?)
