@@ -4,7 +4,7 @@ in this page you can find the _data scheme_ proposal related to the single _docu
 
 # documents 
 
-### types
+### types (resources)
 
 |type|type (json field)|description|
 |---|---|---|
