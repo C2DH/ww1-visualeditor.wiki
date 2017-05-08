@@ -64,13 +64,13 @@ Doc|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_minus_sign:|
 
 ### properties
 
-|property|example|description|
-|---|---|---|
-|id|`number` 26|an unique id|
-|title [en,fr,de]|`object` this is a title |the title of the document|
-|description [en,fr,de]|`object` this is a description |the description of the document|
-|cover|`number` 234|a document ID|
-|content|`string` this is content |free text but we will use YAML format|
+|property|format|example|description|
+|---|---|---|---|
+|id|`number`|`26`|an unique id|
+|title|`object`|`{"en": "this is a title","fr": "C'est un titre","de": "Das ist ein titel"}`|the title of the document|
+|description|`object`|`{"en": "this is a description","fr": "C'est une desciption","de": "Dies ist eine Beschreibung"}`|the description of the document|
+|cover|`array`|`[235]`|a list of document IDs|
+|content|`string`|`module: text`|free text but we will use YAML format|
 
 ### tags
 
@@ -80,7 +80,7 @@ static|a generic static page (about, terms, etc)|
 theme|the theme main page|
 chapter|a single chapter of a theme|
 educational|an education page|
-theme-death|type of theme|
+theme-death|death theme|
 theme-[...]|type of theme|
 
 ### relation
