@@ -21,22 +21,22 @@ in this page you can find the _data scheme_ proposal related to the single _docu
 
 ### properties
 
-|property|example|description|
-|---|---|---|
-|type|`string` person|which type of document|
-|id|`number` 26|an unique id|
-|slug|`string` this-is-a-slug|url slug of the document|
-|start_date|`date` 27/04/1918|the date which the document refers to and starts|
-|end_date|`date` 10/05/1919|the date which the document refers to and ends|
-|date|`string` born in 1918|'verbose' date|
-|coordinates|`geojson object` [lng,lat]|latitude and longitude|
-|title [en,fr,de]|`object` this is a title |the title of the document|
-|description [en,fr,de]|`object` this is a description |the description of the document|
-|ipr|`string` creative commons|the license type|
-|downloadable|`boolean` true|if a document is downloadable|
-|publisher|`object` name: national military museum, id: 234|the owner of the document|
-|transcription|`string` this is a transcription|if the document contains text|
-|place_type|`string` bombing| the kind of place (bombing, cemetery, etc)|
+|property|format|example|description|
+|---|---|---|---|
+|type|`string`|`"person"`|which type of document|
+|id|`number`|`24`|an unique id|
+|slug|`string`|`"this-is-a-slug"`|url slug of the document|
+|start_date|`date`|`27/04/1917`|the date which the document refers to and starts|
+|end_date|`date`|`10/05/1919`|the date which the document refers to and ends|
+|date|`object`|`{"en": "dead in 1918","fr": "mort en 1918","de": "tote im Jahre 1918"}`|'verbose' date|
+|coordinates|`object`|`{"type": "Feature","geometry": {"type": "Point","coordinates": [125.6, 10.1]}}`|geojson object containing coordinates|
+|title|`object`|`{"en": "this is a title","fr": "C'est un titre","de": "Das ist ein titel"}`|the title of the document|
+|description|`object`|`{"en": "this is a description","fr": "C'est une desciption","de": "Dies ist eine Beschreibung"}`|the description of the document|
+|ipr|`string`|`"creative commons"`|the license type|
+|downloadable|`boolean`|`true`|if a document is downloadable|
+|publisher|`object`|`"name":"National Military Museum", "id":234`|the owner of the document|
+|transcription|`string`|`this is a transcription`|if the document contains text|
+|place_type|`string`|`"bombing"`| the kind of place (bombing, cemetery, etc)|
 
 ### types vs properties
 
