@@ -1,7 +1,19 @@
+## intro
+
+Each chapter structure will be defined by a YAML formatted file.
+The `modules` properties will contains and array of modules described below
+```YAML
+modules:
+  - module: text
+    ...
+  - module: gallery
+    ...
+  - module: text_map
+    ...
+```
 ## text
 
 ```YAML
----
 module: text
 background:
   color: #fff
@@ -30,12 +42,10 @@ text:
         Penthea. [Ad vim](http://www.potitur.com/est) sanguineae fecerat armet; cum
         iacit inquit letale, init ipsa.
 mobile: true
----
 ```
 ## object
 
 ```YAML
----
 module: object
 background:
   color: #fff
@@ -54,12 +64,10 @@ caption:
   de: this is a caption
 bbox: [x1,y1,x2,y2]
 mobile: true
----
 ```
 ## gallery
 
 ```YAML
----
 module: gallery
 background:
   color: #fff
@@ -91,12 +99,10 @@ caption:
   fr: this is a caption
   de: this is a caption
 mobile: true
----
 ```
 ## map
 
 ```YAML
----
 module: map
 background:
   color: #fff
@@ -120,12 +126,10 @@ caption:
   fr: this is a caption
   de: this is a caption
 mobile: true
----
 ```
 ## text + object
 
 ```YAML
----
 module: text_object
 background:
   color: #fff
@@ -163,12 +167,10 @@ object:
   bbox: [x1,y1,x2,y2]
 layout: text-object | object-text
 mobile: true
----
 ```
 ## text + gallery
 
 ```YAML
----
 module: text_gallery
 background:
   color: #fff
@@ -220,12 +222,10 @@ gallery:
     de: this is a caption
 layout: text-gallery | gallery-text
 mobile: true
----
 ```
 ## text + map
 
 ```YAML
----
 module: text_map
 background:
   color: #fff
@@ -265,5 +265,4 @@ map:
   animated: true
 layout: text-map | map-text
 mobile: true
----
 ```
