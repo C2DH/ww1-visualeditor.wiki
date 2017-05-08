@@ -34,7 +34,7 @@ in this page you can find the _data scheme_ proposal related to the single _docu
 |description|`object`|`{"en": "this is a description","fr": "C'est une desciption","de": "Dies ist eine Beschreibung"}`|the description of the document|
 |ipr|`string`|`"creative commons"`|the license type|
 |downloadable|`boolean`|`true`|if a document is downloadable|
-|publisher|`object`|`"name":"National Military Museum", "id":234`|the owner of the document|
+|publisher|`object`|`{"name":"National Military Museum", "id":234}`|the owner of the document|
 |transcription|`string`|`this is a transcription`|if the document contains text|
 |place_type|`string`|`"bombing"`| the kind of place (bombing, cemetery, etc)|
 
