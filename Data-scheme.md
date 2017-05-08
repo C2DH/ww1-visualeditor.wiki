@@ -26,8 +26,8 @@ in this page you can find the _data scheme_ proposal related to the single _docu
 |type|`string` person|which type of document|
 |id|`number` 26|an unique id|
 |slug|`string` this-is-a-slug|url slug of the document|
-|start-date|`date` 27/04/1918|the date which the document refers to and starts|
-|end-date|`date` 10/05/1919|the date which the document refers to and ends|
+|start_date|`date` 27/04/1918|the date which the document refers to and starts|
+|end_date|`date` 10/05/1919|the date which the document refers to and ends|
 |date|`string` born in 1918|'verbose' date|
 |coordinates|`geojson object` [lng,lat]|latitude and longitude|
 |title [en,fr,de]|`object` this is a title |the title of the document|
@@ -42,11 +42,11 @@ in this page you can find the _data scheme_ proposal related to the single _docu
 
 |type|id|attachment|date|coordinates|title [en,fr,de]|description [en,fr,de] |rights|downloadable|publisher|transcription|place_type|
 |---|---|---|---|---|---|---|---|---|---|---|---|
-Person|:heavy_check_mark:|:heavy_multiplication_x:|:heavy_minus_sign:|:heavy_minus_sign:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_multiplication_x:|:heavy_multiplication_x:|
-Place|:heavy_check_mark:|:heavy_multiplication_x:|:heavy_minus_sign:|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_multiplication_x:|:heavy_check_mark:|
-Event|:heavy_check_mark:|:heavy_multiplication_x:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_multiplication_x:|:heavy_multiplication_x:|
+Person|:heavy_check_mark:|:heavy_multiplication_x:|:heavy_minus_sign:|:heavy_minus_sign:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_multiplication_x:|:heavy_multiplication_x:|:heavy_multiplication_x:|:heavy_multiplication_x:|:heavy_multiplication_x:|
+Place|:heavy_check_mark:|:heavy_multiplication_x:|:heavy_minus_sign:|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_multiplication_x:|:heavy_multiplication_x:|:heavy_multiplication_x:|:heavy_multiplication_x:|:heavy_check_mark:|
+Event|:heavy_check_mark:|:heavy_multiplication_x:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_multiplication_x:|:heavy_multiplication_x:|:heavy_multiplication_x:|:heavy_multiplication_x:|:heavy_multiplication_x:|
 Letter|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_minus_sign:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_minus_sign:|:heavy_multiplication_x:|
-Telegram|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_minus_sign:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_minus_sign:|:heavy_multiplication_x:|
+Report|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_minus_sign:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_minus_sign:|:heavy_multiplication_x:|
 Picture|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_minus_sign:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_multiplication_x:|:heavy_multiplication_x:|
 Physical objects|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_minus_sign:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_multiplication_x:|:heavy_multiplication_x:|
 Video|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_minus_sign:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_minus_sign:|:heavy_multiplication_x:|
@@ -58,20 +58,9 @@ Doc (pdf,txt)|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_mi
 |source|target|
 |---|---|
 |document|document|
-|document|tag|
+|document|story|
 
 # story
-
-### tags (three languages?)
-
-|tag|description|
-|---|---|
-Static|a generic static page (about, terms, etc)|
-Theme|the theme main page|
-Chapter|a single chapter of a theme|
-Educational|an education page|
-Death|type of theme|
-...|type of theme|
 
 ### properties
 
@@ -82,6 +71,17 @@ Death|type of theme|
 |description [en,fr,de]|`object` this is a description |the description of the document|
 |cover|`number` 234|a document ID|
 |content|`string` this is content |free text but we will use YAML format|
+
+### tags
+
+|tag|description|
+|---|---|
+static|a generic static page (about, terms, etc)|
+theme|the theme main page|
+chapter|a single chapter of a theme|
+educational|an education page|
+theme-death|type of theme|
+theme-[...]|type of theme|
 
 ### relation
 
