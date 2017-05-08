@@ -9,6 +9,7 @@ in this page you can find the _data scheme_ proposal related to the single _docu
 |type|type (json field)|description|
 |---|---|---|
 |entity|person|a relevant person|
+|entity|organisation|a relevant organisation (political party)|
 |entity|place|a relevant place|
 |entity|event|an event with an exact date|
 |image|letter|an image containing text as a letter|
@@ -42,6 +43,7 @@ in this page you can find the _data scheme_ proposal related to the single _docu
 
 |type|id|slug|start_date|end_date|date|coordinates|title|description|ipr|downloadable|publisher|transcription|place_type|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+Person|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_minus_sign:|:heavy_minus_sign:|:heavy_minus_sign:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_multiplication_x:|:heavy_multiplication_x:|:heavy_multiplication_x:|:heavy_multiplication_x:|:heavy_multiplication_x:|
 Person|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_minus_sign:|:heavy_minus_sign:|:heavy_minus_sign:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_multiplication_x:|:heavy_multiplication_x:|:heavy_multiplication_x:|:heavy_multiplication_x:|:heavy_multiplication_x:|
 Place|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_minus_sign:|:heavy_minus_sign:|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_multiplication_x:|:heavy_multiplication_x:|:heavy_multiplication_x:|:heavy_multiplication_x:|:heavy_check_mark:|
 Event|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_multiplication_x:|:heavy_multiplication_x:|:heavy_multiplication_x:|:heavy_multiplication_x:|:heavy_multiplication_x:|
