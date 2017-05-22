@@ -20,8 +20,8 @@ background:
   object:
     id: 234
     type: image
-    opacity: 0.5
     bbox: [x1,y1,x2,y2]
+    overlay: rgba(245,31,24,0.6)
 text:
   position: left | center | right
   color: #000
@@ -52,8 +52,8 @@ background:
   object:
     id: 234
     type: image
-    opacity: 0.5
     bbox: [x1,y1,x2,y2]
+    overlay: rgba(245,31,24,0.6)
 type: image | video | etc
 id: 234
 size: small | medium | big
@@ -74,8 +74,8 @@ background:
   object:
     id: 234
     type: image
-    opacity: 0.5
     bbox: [x1,y1,x2,y2]
+    overlay: rgba(245,31,24,0.6)
 objects:
   - id: 234
     type: image | video | etc
@@ -109,8 +109,8 @@ background:
   object:
     id: 234
     type: image
-    opacity: 0.5
     bbox: [x1,y1,x2,y2]
+    overlay: rgba(245,31,24,0.6)
 objects:
   - id: 234
     type: place
@@ -136,8 +136,8 @@ background:
   object:
     id: 234
     type: image
-    opacity: 0.5
     bbox: [x1,y1,x2,y2]
+    overlay: rgba(245,31,24,0.6)
 text:
   color: #000
   content:
@@ -177,8 +177,8 @@ background:
   object:
     id: 234
     type: image
-    opacity: 0.5
     bbox: [x1,y1,x2,y2]
+    overlay: rgba(245,31,24,0.6)
 text:
   color: #000
   content:
@@ -232,8 +232,8 @@ background:
   object:
     id: 234
     type: image
-    opacity: 0.5
     bbox: [x1,y1,x2,y2]
+  overlay: rgba(245,31,24,0.6)
 text:
   color: #000
   content:
