@@ -74,6 +74,8 @@ Doc|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|:heavy_minus_sign:|
 |title|`object`|`{"en": "this is a title","fr": "C'est un titre","de": "Das ist ein titel"}`|the title of the document|
 |description|`object`|`{"en": "this is a description","fr": "C'est une desciption","de": "Dies ist eine Beschreibung"}`|the description of the document|
 |cover|`array`|`[235]`|a list of document IDs|
+|overlay|`string`|`rgba(255,255,255,0.5)`|color and alpha of the cover overlay|
+|color|`string`|`#fff`|text color|
 |content|`string`|`module: text`|free text but we will use YAML format|
 
 ### tags
