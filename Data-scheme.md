@@ -13,13 +13,15 @@ in this page you can find the _data scheme_ proposal related to the single _docu
 |entity|place|a relevant place|
 |entity|event|an event with an exact date|
 |entity|glossary|an relevant entity the user needs to know|
-|image|letter|an image containing text as a letter|
-|image|report|an image containing text of an official document|
-|image|picture|an image|
-|image|physical_objects|an image representing a physical objects|
+|image|image|a picture|
+|image|correspondance|an image containing text as a letter|
+|image|newspaper clipping|an image from a newspapaer|
+|image|physical object|an image representing a physical object|
+|image|other document|all the other images not in the previous types :) |
 |video|video|a video|
 |audio|audio|an audio|
-|pdf|doc|a generic document|
+|pdf|other document|a generic document|
+|pdf|resource|a pdf to show just in the `resource` static page|
 
 ### properties
 
