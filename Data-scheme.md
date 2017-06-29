@@ -6,7 +6,7 @@ in this page you can find the _data scheme_ proposal related to the single _docu
 
 ### types (resources)
 
-|type|type (json field)|description|
+|type|data__type|description|
 |---|---|---|
 |entity|person|a relevant person|
 |entity|organisation|a relevant organisation (political party)|
